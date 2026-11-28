@@ -11,7 +11,7 @@ Moni corre y salta obstáculos. Al chocar con un bloque "?" aparece una pregunta
 - Elegir la operación y comprobar con la operación inversa
 
 ## Cómo jugar
-Abrir `index.html` en el navegador de un celular, tableta o computadora. No necesita instalación ni internet después de cargar la página.
+Abrir `index.html` en el navegador de un celular, tableta o computadora. No necesita instalación; requiere conexión a internet para cargar la página.
 
 ## Para el adulto
 El botón "Panel del adulto" muestra una lista de cotejo sugerida, calculada con las respuestas de la sesión. Los registros se guardan solo en el dispositivo.
