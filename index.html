@@ -1,7 +1,22 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Moni el Mono Saltarín</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Juego de plataformas para practicar sumas y restas en segundo grado.">
+<meta name="theme-color" content="#BFE6FF">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Moni">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@600;700;800&display=swap">
 <style>
+body{margin:0}
+
 /* Concepto: un juego de plataformas de pantalla completa; el mundo es colorido y todo lo demás (preguntas, panel) es una tarjeta clara encima. */
 :root{
   --bg:#BFE6FF; --surface:#FFFFFF; --ink:#16233A; --muted:#506078; --line:#C9D6E6; --soft:#E3EEF9;
@@ -97,7 +112,8 @@ th{background:var(--soft)}
 details summary{cursor:pointer;font-weight:800;min-height:36px}
 @media (prefers-reduced-motion:reduce){.opt.right{animation:none}}
 </style>
-
+</head>
+<body>
 <div id="app">
   <section id="sWelcome" class="hero">
     <canvas id="wcv" width="480" height="480" aria-label="Moni, el mono, saltando"></canvas>
@@ -779,3 +795,6 @@ document.addEventListener('visibilitychange',function(){if(document.hidden&&G&&r
 show('sWelcome');
 })();
 </script>
+
+</body>
+</html>
